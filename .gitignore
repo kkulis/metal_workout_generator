@@ -1,0 +1,4 @@
+.venv/
+.env.development
+__pycache__/
+.streamlit/config.toml
